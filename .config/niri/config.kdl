@@ -97,6 +97,10 @@ input {
     position x=1280 y=0
 }
 
+output "DP-2" {
+    mode "3840x2160@143.996"
+}
+
 // switch-events {
 //     lid-close { spawn "swaylock" "-c" "000000"; }
 // }
