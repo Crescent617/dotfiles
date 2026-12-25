@@ -303,7 +303,9 @@ return {
     event = "VeryLazy",
     config = function()
       require("scrollbar").setup {
-        hide_if_all_visible = true,
+        scrollbar = {
+          hide_if_all_visible = true,
+        },
         marks = {
           Cursor = { text = "🐭" },
         },
